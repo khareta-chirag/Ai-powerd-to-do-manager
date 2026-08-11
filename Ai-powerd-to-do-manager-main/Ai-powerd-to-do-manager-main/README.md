@@ -1,0 +1,30 @@
+# 📝 AI-Powered To-Do Manager  
+
+An interactive **to-do list manager** built with **Streamlit** and powered by **LLaMA 3 (via LangChain Ollama)**.  
+This app allows you to **add, update, delete, complete tasks** and get **AI-generated task suggestions** to boost productivity.  
+
+---
+
+## 🚀 Features
+- ✅ Add, update, delete, and complete tasks  
+- ✅ Track completed tasks with timestamps  
+- ✅ Clear all tasks at once  
+- ✅ AI-powered task suggestions for productivity, health, and growth  
+- ✅ Simple, interactive UI built with **Streamlit**  
+
+---
+
+## 🛠️ Tech Stack
+- **Python 3.9+**  
+- **Streamlit** (UI framework)  
+- **LangChain Ollama** (AI integration with LLaMA 3)  
+- **Datetime** (task completion tracking)  
+
+---
+
+## 📦 Installation & Setup
+
+1. Clone the repository or download the project files:  
+   ```bash
+   git clone https://github.com/mohit26061999/Ai-powerd-to-do-manager.git
+   cd ai-todo-manager
